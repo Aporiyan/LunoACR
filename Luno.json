@@ -1,0 +1,17 @@
+{
+  "author": "Luno",
+  "version": "1.0.0",
+  "description": "\u0022Parece que va a llover.\u0022",
+  "supportedJobs": [
+    {
+      "job": "NIN",
+      "contentScope": "Unspecified"
+    }
+  ],
+  "apiVersion": 15,
+  "referencePromeVersion": "1.5.9.6",
+  "downloadUrl": "https://www",
+  "sourceRepositoryUrl": "",
+  "sponsorUrl": "",
+  "sha256": "1211f118fa51cfa0b763c55b1ec130137ec63a785866b36a672ed89a2540c060"
+}
