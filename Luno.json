@@ -1,6 +1,6 @@
 {
   "author": "Luno",
-  "version": "1.0.1",
+  "version": "2.0.0.20",
   "description": "\"Parece que va a llover.\"",
   "supportedJobs": [
     {
@@ -9,9 +9,9 @@
     }
   ],
   "apiVersion": 15,
-  "referencePromeVersion": "1.5.9.6",
+  "referencePromeVersion": "1.5.12.0",
   "downloadUrl": "https://raw.githubusercontent.com/Aporiyan/LunoACR/refs/heads/main/Luno.zip",
   "sourceRepositoryUrl": "",
   "sponsorUrl": "",
-  "sha256": "05fc52b590e7ca51ad1aa0905371cb43b7c2e06ee42465a48f1491dd51747dbd"
+  "sha256": "8182690b5d2f876628ffb5fbb5a24c4a14ed9c30232b42b92ff1226f1def183e"
 }
